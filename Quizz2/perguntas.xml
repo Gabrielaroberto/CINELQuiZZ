@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- correta = posição (1 a 4) da resposta certa. Cada pergunta tem 2 a 4 respostas. -->
+<perguntas>
+
+  <!-- DESPORTO/ ESPORTE · NÍVEL 1 -->
+  <pergunta tema="Desporto" nivel="1" correta="3"><texto>Quantos jogadores tem uma equipa de futebol em campo?</texto><resposta>9</resposta><resposta>10</resposta><resposta>11</resposta><resposta>12</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="1" correta="2"><texto>Em que país se realizaram os Jogos Olímpicos de 2016?</texto><resposta>China</resposta><resposta>Brasil</resposta><resposta>Reino Unido</resposta><resposta>Japão</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="1" correta="1"><texto>Qual é o clube português conhecido como "Dragões"?</texto><resposta>FC Porto</resposta><resposta>Sporting CP</resposta><resposta>SL Benfica</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="1" correta="2"><texto>Que cor tem o cartão que significa expulsão no futebol?</texto><resposta>Amarelo</resposta><resposta>Vermelho</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="1" correta="3"><texto>Em que desporto se usa uma raquete e um volante?</texto><resposta>Ténis</resposta><resposta>Squash</resposta><resposta>Badminton</resposta><resposta>Ténis de mesa</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="1" correta="1"><texto>Quantos jogadores tem uma equipa de voleibol em campo?</texto><resposta>6</resposta><resposta>5</resposta><resposta>7</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="1" correta="2"><texto>Qual é o clube português conhecido como "Leões"?</texto><resposta>SL Benfica</resposta><resposta>Sporting CP</resposta><resposta>SC Braga</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="1" correta="3"><texto>De quantos em quantos anos se realizam os Jogos Olímpicos de Verão?</texto><resposta>2 anos</resposta><resposta>3 anos</resposta><resposta>4 anos</resposta><resposta>5 anos</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="1" correta="1"><texto>Que desporto pratica Rafael Nadal?</texto><resposta>Ténis</resposta><resposta>Golfe</resposta><resposta>Basquetebol</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="1" correta="2"><texto>Quantos minutos dura um jogo de futebol (sem prolongamento)?</texto><resposta>60</resposta><resposta>90</resposta><resposta>100</resposta><resposta>120</resposta></pergunta>
+
+	<!-- DESPORTO/ ESPORTE · NÍVEL 2 -->
+	<pergunta tema="Desporto" nivel="2" correta="1"><texto>Que seleção venceu o Campeonato do Mundo de futebol de 2018?</texto><resposta>França</resposta><resposta>Croácia</resposta><resposta>Alemanha</resposta><resposta>Brasil</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="2" correta="3"><texto>Que seleção venceu o Euro 2004, realizado em Portugal?</texto><resposta>Portugal</resposta><resposta>República Checa</resposta><resposta>Grécia</resposta><resposta>Holanda</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="2" correta="2"><texto>Qual é o país de origem do judo?</texto><resposta>China</resposta><resposta>Japão</resposta><resposta>Coreia do Sul</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="2" correta="1"><texto>Que seleção venceu o Euro 2016?</texto><resposta>Portugal</resposta><resposta>França</resposta><resposta>Alemanha</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="2" correta="3"><texto>Quantos sets, no máximo, tem um jogo de ténis masculino de Grand Slam?</texto><resposta>3</resposta><resposta>4</resposta><resposta>5</resposta><resposta>7</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="2" correta="2"><texto>Qual é a distância de uma maratona?</texto><resposta>40,000 km</resposta><resposta>42,195 km</resposta><resposta>45,000 km</resposta><resposta>50,000 km</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="2" correta="2"><texto>Em que cidade nasceu Eusébio?</texto><resposta>Lisboa</resposta><resposta>Maputo (Lourenço Marques)</resposta><resposta>Luanda</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="2" correta="3"><texto>Em que modalidade se disputa a Volta a França (Tour de France)?</texto><resposta>Atletismo</resposta><resposta>Automobilismo</resposta><resposta>Ciclismo</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="2" correta="1"><texto>Que seleção tem mais títulos de campeão do mundo de futebol masculino?</texto><resposta>Brasil</resposta><resposta>Alemanha</resposta><resposta>Itália</resposta><resposta>Argentina</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="2" correta="2"><texto>Quantos jogadores tem uma equipa de basquetebol em campo?</texto><resposta>6</resposta><resposta>5</resposta><resposta>7</resposta></pergunta>
+
+	<!-- DESPORTO/ ESPORTE · NÍVEL 13 -->
+	<pergunta tema="Desporto" nivel="3" correta="1"><texto>Quem é o melhor marcador de sempre em fases finais de Mundiais de futebol masculino?</texto><resposta>Miroslav Klose</resposta><resposta>Ronaldo Nazário</resposta><resposta>Pelé</resposta><resposta>Gerd Müller</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="3" correta="2"><texto>Em que ano se realizou o primeiro Campeonato do Mundo de futebol?</texto><resposta>1924</resposta><resposta>1930</resposta><resposta>1934</resposta><resposta>1950</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="3" correta="3"><texto>Quem venceu os 100 metros nos Jogos Olímpicos de Pequim 2008?</texto><resposta>Tyson Gay</resposta><resposta>Asafa Powell</resposta><resposta>Usain Bolt</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="3" correta="2"><texto>Em que cidade se realizaram os Jogos Olímpicos de 1992?</texto><resposta>Atlanta</resposta><resposta>Barcelona</resposta><resposta>Seul</resposta><resposta>Sydney</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="3" correta="1"><texto>Quem foi o primeiro português campeão olímpico?</texto><resposta>Carlos Lopes</resposta><resposta>Rosa Mota</resposta><resposta>Fernanda Ribeiro</resposta><resposta>Nelson Évora</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="3" correta="3"><texto>Quantos títulos mundiais de Fórmula 1 conquistou Michael Schumacher?</texto><resposta>5</resposta><resposta>6</resposta><resposta>7</resposta><resposta>8</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="3" correta="1"><texto>Em que desporto se disputa a Taça Davis?</texto><resposta>Ténis</resposta><resposta>Golfe</resposta><resposta>Râguebi</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="3" correta="2"><texto>Que seleção venceu o Campeonato do Mundo de futebol de 2022?</texto><resposta>França</resposta><resposta>Argentina</resposta><resposta>Croácia</resposta><resposta>Marrocos</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="3" correta="3"><texto>Qual é o comprimento de uma piscina olímpica?</texto><resposta>25 m</resposta><resposta>33 m</resposta><resposta>50 m</resposta><resposta>100 m</resposta></pergunta>
+  <pergunta tema="Desporto" nivel="3" correta="2"><texto>Quantos pontos vale um ensaio (try) no râguebi?</texto><resposta>3</resposta><resposta>5</resposta><resposta>7</resposta></pergunta>
+
+  <!--  HISTÓRIA · NÍVEL 1 -->
+  <pergunta tema="História" nivel="1" correta="2"><texto>Em que ano ocorreu a Revolução dos Cravos?</texto><resposta>1964</resposta><resposta>1974</resposta><resposta>1984</resposta><resposta>1975</resposta></pergunta>
+  <pergunta tema="História" nivel="1" correta="1"><texto>Quem descobriu o caminho marítimo para a Índia?</texto><resposta>Vasco da Gama</resposta><resposta>Pedro Álvares Cabral</resposta><resposta>Bartolomeu Dias</resposta></pergunta>
+  <pergunta tema="História" nivel="1" correta="3"><texto>Quem foi o primeiro rei de Portugal?</texto><resposta>D. Sancho I</resposta><resposta>D. Dinis</resposta><resposta>D. Afonso Henriques</resposta><resposta>D. João I</resposta></pergunta>
+  <pergunta tema="História" nivel="1" correta="2"><texto>Em que ano o Homem chegou pela primeira vez à Lua?</texto><resposta>1959</resposta><resposta>1969</resposta><resposta>1979</resposta></pergunta>
+  <pergunta tema="História" nivel="1" correta="1"><texto>Que civilização construiu as pirâmides de Gizé?</texto><resposta>Egípcia</resposta><resposta>Romana</resposta><resposta>Grega</resposta><resposta>Maia</resposta></pergunta>
+  <pergunta tema="História" nivel="1" correta="3"><texto>Em que ano chegou Pedro Álvares Cabral ao Brasil?</texto><resposta>1492</resposta><resposta>1498</resposta><resposta>1500</resposta></pergunta>
+  <pergunta tema="História" nivel="1" correta="2"><texto>Que líder francês se coroou imperador em 1804?</texto><resposta>Luís XIV</resposta><resposta>Napoleão Bonaparte</resposta><resposta>Charles de Gaulle</resposta></pergunta>
+  <pergunta tema="História" nivel="1" correta="1"><texto>Em que ano terminou a Segunda Guerra Mundial?</texto><resposta>1945</resposta><resposta>1918</resposta><resposta>1939</resposta><resposta>1950</resposta></pergunta>
+  <pergunta tema="História" nivel="1" correta="2"><texto>Que cidade portuguesa foi destruída por um grande terramoto em 1755?</texto><resposta>Porto</resposta><resposta>Lisboa</resposta><resposta>Coimbra</resposta></pergunta>
+  <pergunta tema="História" nivel="1" correta="3"><texto>Que povo construiu o Coliseu de Roma?</texto><resposta>Gregos</resposta><resposta>Egípcios</resposta><resposta>Romanos</resposta><resposta>Fenícios</resposta></pergunta>
+
+	<!--  HISTÓRIA · NÍVEL 2 -->
+  <pergunta tema="História" nivel="2" correta="2"><texto>Em que ano caiu o Muro de Berlim?</texto><resposta>1985</resposta><resposta>1989</resposta><resposta>1991</resposta><resposta>1961</resposta></pergunta>
+  <pergunta tema="História" nivel="2" correta="1"><texto>Em que ano começou a Primeira Guerra Mundial?</texto><resposta>1914</resposta><resposta>1918</resposta><resposta>1905</resposta></pergunta>
+  <pergunta tema="História" nivel="2" correta="3"><texto>Quem era o rei de Portugal na Batalha de Aljubarrota (1385)?</texto><resposta>D. Afonso V</resposta><resposta>D. Fernando</resposta><resposta>D. João I</resposta><resposta>D. Dinis</resposta></pergunta>
+  <pergunta tema="História" nivel="2" correta="2"><texto>Em que ano foi implantada a República em Portugal?</texto><resposta>1890</resposta><resposta>1910</resposta><resposta>1926</resposta></pergunta>
+  <pergunta tema="História" nivel="2" correta="1"><texto>Que infante é conhecido por impulsionar os Descobrimentos portugueses?</texto><resposta>Infante D. Henrique</resposta><resposta>Infante D. Pedro</resposta><resposta>Infante D. Fernando</resposta></pergunta>
+  <pergunta tema="História" nivel="2" correta="3"><texto>Em que ano Portugal aderiu à então CEE (atual União Europeia)?</texto><resposta>1974</resposta><resposta>1981</resposta><resposta>1986</resposta><resposta>1992</resposta></pergunta>
+  <pergunta tema="História" nivel="2" correta="2"><texto>Quem foi o primeiro Presidente dos Estados Unidos da América?</texto><resposta>Abraham Lincoln</resposta><resposta>George Washington</resposta><resposta>Thomas Jefferson</resposta></pergunta>
+  <pergunta tema="História" nivel="2" correta="1"><texto>Que tratado dividiu o Novo Mundo entre Portugal e Castela em 1494?</texto><resposta>Tratado de Tordesilhas</resposta><resposta>Tratado de Windsor</resposta><resposta>Tratado de Alcáçovas</resposta><resposta>Tratado de Methuen</resposta></pergunta>
+  <pergunta tema="História" nivel="2" correta="2"><texto>Em que ano ocorreu a Revolução Francesa?</texto><resposta>1689</resposta><resposta>1789</resposta><resposta>1815</resposta></pergunta>
+  <pergunta tema="História" nivel="2" correta="3"><texto>Quem foi o chefe do governo do Estado Novo em Portugal?</texto><resposta>Marcelo Caetano</resposta><resposta>Sidónio Pais</resposta><resposta>António de Oliveira Salazar</resposta><resposta>Mário Soares</resposta></pergunta>
+
+	<!--  HISTÓRIA · NÍVEL 3 -->
+  <pergunta tema="História" nivel="3" correta="1"><texto>Em que ano foi restaurada a independência de Portugal face a Espanha?</texto><resposta>1640</resposta><resposta>1580</resposta><resposta>1668</resposta><resposta>1383</resposta></pergunta>
+  <pergunta tema="História" nivel="3" correta="3"><texto>Quem foi o último rei de Portugal?</texto><resposta>D. Carlos I</resposta><resposta>D. Luís I</resposta><resposta>D. Manuel II</resposta></pergunta>
+  <pergunta tema="História" nivel="3" correta="2"><texto>Em que ano foi assinado o Tratado de Windsor entre Portugal e Inglaterra?</texto><resposta>1294</resposta><resposta>1386</resposta><resposta>1415</resposta><resposta>1703</resposta></pergunta>
+  <pergunta tema="História" nivel="3" correta="1"><texto>Quem liderou a expedição que iniciou a primeira viagem de circum-navegação (1519)?</texto><resposta>Fernão de Magalhães</resposta><resposta>Cristóvão Colombo</resposta><resposta>Vasco da Gama</resposta></pergunta>
+  <pergunta tema="História" nivel="3" correta="3"><texto>Em que ano caiu Constantinopla às mãos dos otomanos?</texto><resposta>1204</resposta><resposta>1492</resposta><resposta>1453</resposta><resposta>1517</resposta></pergunta>
+  <pergunta tema="História" nivel="3" correta="2"><texto>Em que ano os portugueses conquistaram Ceuta?</texto><resposta>1385</resposta><resposta>1415</resposta><resposta>1434</resposta></pergunta>
+  <pergunta tema="História" nivel="3" correta="1"><texto>Quem foi o primeiro imperador de Roma?</texto><resposta>Augusto</resposta><resposta>Júlio César</resposta><resposta>Nero</resposta><resposta>Trajano</resposta></pergunta>
+  <pergunta tema="História" nivel="3" correta="2"><texto>Em que ano foi a Batalha de Waterloo?</texto><resposta>1805</resposta><resposta>1815</resposta><resposta>1830</resposta><resposta>1789</resposta></pergunta>
+  <pergunta tema="História" nivel="3" correta="3"><texto>Em que ano Macau foi entregue à China por Portugal?</texto><resposta>1974</resposta><resposta>1997</resposta><resposta>1999</resposta></pergunta>
+  <pergunta tema="História" nivel="3" correta="1"><texto>Em que ano começaram as invasões francesas em Portugal (Junot)?</texto><resposta>1807</resposta><resposta>1755</resposta><resposta>1820</resposta><resposta>1792</resposta></pergunta>
+
+  <!--  CINEMA · NÍVEL 1  -->
+  <pergunta tema="Cinema" nivel="1" correta="2"><texto>Em que filme de animação aparece o leão Simba?</texto><resposta>Madagáscar</resposta><resposta>O Rei Leão</resposta><resposta>Tarzan</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="1" correta="1"><texto>Que estúdio criou o filme Toy Story?</texto><resposta>Pixar</resposta><resposta>DreamWorks</resposta><resposta>Illumination</resposta><resposta>Warner Bros.</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="1" correta="3"><texto>Que ator interpreta Jack Sparrow em Piratas das Caraíbas?</texto><resposta>Orlando Bloom</resposta><resposta>Brad Pitt</resposta><resposta>Johnny Depp</resposta><resposta>Tom Cruise</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="1" correta="2"><texto>Que animal é o companheiro inseparável do Shrek?</texto><resposta>Cavalo</resposta><resposta>Burro</resposta><resposta>Gato</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="1" correta="1"><texto>Como se chama a escola de magia de Harry Potter?</texto><resposta>Hogwarts</resposta><resposta>Durmstrang</resposta><resposta>Beauxbatons</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="1" correta="3"><texto>Como se chama o pequeno robô da Pixar que limpa lixo na Terra?</texto><resposta>R2-D2</resposta><resposta>Baymax</resposta><resposta>WALL-E</resposta><resposta>Bumblebee</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="1" correta="2"><texto>Quem realizou o filme Titanic (1997)?</texto><resposta>Steven Spielberg</resposta><resposta>James Cameron</resposta><resposta>Ridley Scott</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="1" correta="1"><texto>Qual é a princesa de Frozen com poderes de gelo?</texto><resposta>Elsa</resposta><resposta>Ariel</resposta><resposta>Bela</resposta><resposta>Moana</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="1" correta="3"><texto>Em Star Wars, quem é o pai de Luke Skywalker?</texto><resposta>Obi-Wan Kenobi</resposta><resposta>Yoda</resposta><resposta>Darth Vader</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="1" correta="2"><texto>Que super-herói tem a identidade secreta de Peter Parker?</texto><resposta>Batman</resposta><resposta>Homem-Aranha</resposta><resposta>Super-Homem</resposta><resposta>Homem de Ferro</resposta></pergunta>
+
+	<!--  CINEMA · NÍVEL 2  -->
+  <pergunta tema="Cinema" nivel="2" correta="1"><texto>Quem realizou o filme Pulp Fiction?</texto><resposta>Quentin Tarantino</resposta><resposta>Martin Scorsese</resposta><resposta>David Fincher</resposta><resposta>Tim Burton</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="2" correta="3"><texto>Que filme conquistou 11 Óscares na cerimónia de 1998?</texto><resposta>O Paciente Inglês</resposta><resposta>Gladiador</resposta><resposta>Titanic</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="2" correta="2"><texto>Que ator interpretou Forrest Gump?</texto><resposta>Tom Cruise</resposta><resposta>Tom Hanks</resposta><resposta>Kevin Costner</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="2" correta="1"><texto>Quem realizou a trilogia cinematográfica O Senhor dos Anéis?</texto><resposta>Peter Jackson</resposta><resposta>George Lucas</resposta><resposta>Christopher Nolan</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="2" correta="3"><texto>Que ator interpretou o protagonista de Gladiador (2000)?</texto><resposta>Mel Gibson</resposta><resposta>Brad Pitt</resposta><resposta>Russell Crowe</resposta><resposta>Hugh Jackman</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="2" correta="2"><texto>Como se chama o hotel assombrado do filme O Shining?</texto><resposta>Bates Motel</resposta><resposta>Overlook Hotel</resposta><resposta>Grand Budapest</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="2" correta="1"><texto>Quem realizou Jurassic Park (1993)?</texto><resposta>Steven Spielberg</resposta><resposta>James Cameron</resposta><resposta>Robert Zemeckis</resposta><resposta>Ridley Scott</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="2" correta="2"><texto>Que filme de Christopher Nolan se passa em sonhos dentro de sonhos?</texto><resposta>Interstellar</resposta><resposta>A Origem (Inception)</resposta><resposta>Dunkirk</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="2" correta="3"><texto>Que ator interpretou o Joker em O Cavaleiro das Trevas (2008)?</texto><resposta>Joaquin Phoenix</resposta><resposta>Jack Nicholson</resposta><resposta>Heath Ledger</resposta><resposta>Jared Leto</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="2" correta="1"><texto>Que realizador português fez Aniki-Bóbó (1942)?</texto><resposta>Manoel de Oliveira</resposta><resposta>João César Monteiro</resposta><resposta>Pedro Costa</resposta></pergunta>
+
+	<!--  CINEMA · NÍVEL 3  -->
+  <pergunta tema="Cinema" nivel="3" correta="2"><texto>Quem realizou Cidadão Kane (1941)?</texto><resposta>Alfred Hitchcock</resposta><resposta>Orson Welles</resposta><resposta>John Ford</resposta><resposta>Billy Wilder</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="3" correta="1"><texto>Qual foi o primeiro filme sonoro de longa-metragem, estreado em 1927?</texto><resposta>O Cantor de Jazz</resposta><resposta>Metropolis</resposta><resposta>O Garoto</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="3" correta="3"><texto>Que filme venceu o primeiro Óscar de Melhor Filme (cerimónia de 1929)?</texto><resposta>Aurora</resposta><resposta>O Circo</resposta><resposta>Asas (Wings)</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="3" correta="2"><texto>Quem realizou Psico (1960)?</texto><resposta>Stanley Kubrick</resposta><resposta>Alfred Hitchcock</resposta><resposta>Orson Welles</resposta><resposta>Roman Polanski</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="3" correta="1"><texto>Que filme sul-coreano foi o primeiro de língua não inglesa a vencer o Óscar de Melhor Filme?</texto><resposta>Parasitas</resposta><resposta>Oldboy</resposta><resposta>Train to Busan</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="3" correta="3"><texto>Quem realizou 2001: Odisseia no Espaço?</texto><resposta>Ridley Scott</resposta><resposta>Steven Spielberg</resposta><resposta>Stanley Kubrick</resposta><resposta>George Lucas</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="3" correta="2"><texto>Quem realizou Os Sete Samurais (1954)?</texto><resposta>Yasujiro Ozu</resposta><resposta>Akira Kurosawa</resposta><resposta>Hayao Miyazaki</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="3" correta="1"><texto>Que ator interpretou Vito Corleone em O Padrinho (1972)?</texto><resposta>Marlon Brando</resposta><resposta>Al Pacino</resposta><resposta>Robert De Niro</resposta><resposta>James Caan</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="3" correta="3"><texto>Em que festival de cinema é atribuída a Palma de Ouro?</texto><resposta>Veneza</resposta><resposta>Berlim</resposta><resposta>Cannes</resposta></pergunta>
+  <pergunta tema="Cinema" nivel="3" correta="2"><texto>Quem realizou o filme A Doce Vida (La Dolce Vita, 1960)?</texto><resposta>Vittorio De Sica</resposta><resposta>Federico Fellini</resposta><resposta>Luchino Visconti</resposta><resposta>Sergio Leone</resposta></pergunta>
+
+
+  <!--  LITERATURA · NÍVEL 1  -->
+  <pergunta tema="Literatura" nivel="1" correta="1"><texto>Quem escreveu Os Lusíadas?</texto><resposta>Luís de Camões</resposta><resposta>Fernando Pessoa</resposta><resposta>Eça de Queirós</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="1" correta="3"><texto>Quem escreveu O Principezinho?</texto><resposta>Jules Verne</resposta><resposta>Victor Hugo</resposta><resposta>Antoine de Saint-Exupéry</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="1" correta="2"><texto>Quem escreveu a saga Harry Potter?</texto><resposta>J. R. R. Tolkien</resposta><resposta>J. K. Rowling</resposta><resposta>Suzanne Collins</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="1" correta="1"><texto>Quem escreveu Dom Quixote de la Mancha?</texto><resposta>Miguel de Cervantes</resposta><resposta>Gil Vicente</resposta><resposta>Federico García Lorca</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="1" correta="2"><texto>Que escritor português ganhou o Prémio Nobel da Literatura em 1998?</texto><resposta>Eça de Queirós</resposta><resposta>José Saramago</resposta><resposta>Miguel Torga</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="1" correta="3"><texto>Quem escreveu a tragédia Romeu e Julieta?</texto><resposta>Charles Dickens</resposta><resposta>Oscar Wilde</resposta><resposta>William Shakespeare</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="1" correta="1"><texto>Quem escreveu Alice no País das Maravilhas?</texto><resposta>Lewis Carroll</resposta><resposta>Roald Dahl</resposta><resposta>Hans Christian Andersen</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="1" correta="2"><texto>Quem escreveu o romance Os Maias?</texto><resposta>Camilo Castelo Branco</resposta><resposta>Eça de Queirós</resposta><resposta>Almeida Garrett</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="1" correta="3"><texto>Quem escreveu o livro de poesia Mensagem?</texto><resposta>Sophia de Mello Breyner</resposta><resposta>Luís de Camões</resposta><resposta>Fernando Pessoa</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="1" correta="2"><texto>Quantos livros tem a série principal de Harry Potter?</texto><resposta>5</resposta><resposta>7</resposta><resposta>9</resposta></pergunta>
+
+	<!--  LITERATURA · NÍVEL 2  -->
+  <pergunta tema="Literatura" nivel="2" correta="1"><texto>Quem escreveu Ensaio sobre a Cegueira?</texto><resposta>José Saramago</resposta><resposta>António Lobo Antunes</resposta><resposta>Vergílio Ferreira</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="2" correta="3"><texto>Quem escreveu Amor de Perdição?</texto><resposta>Eça de Queirós</resposta><resposta>Júlio Dinis</resposta><resposta>Camilo Castelo Branco</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="2" correta="2"><texto>Quem escreveu o romance 1984?</texto><resposta>Aldous Huxley</resposta><resposta>George Orwell</resposta><resposta>Ray Bradbury</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="2" correta="1"><texto>Quem escreveu Orgulho e Preconceito?</texto><resposta>Jane Austen</resposta><resposta>Emily Brontë</resposta><resposta>Mary Shelley</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="2" correta="3"><texto>Quem escreveu Crime e Castigo?</texto><resposta>Liev Tolstói</resposta><resposta>Anton Tchékhov</resposta><resposta>Fiódor Dostoiévski</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="2" correta="2"><texto>Quem escreveu O Senhor dos Anéis?</texto><resposta>C. S. Lewis</resposta><resposta>J. R. R. Tolkien</resposta><resposta>George R. R. Martin</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="2" correta="1"><texto>Quem escreveu O Velho e o Mar?</texto><resposta>Ernest Hemingway</resposta><resposta>John Steinbeck</resposta><resposta>Mark Twain</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="2" correta="3"><texto>Quem escreveu Cem Anos de Solidão?</texto><resposta>Jorge Luis Borges</resposta><resposta>Mario Vargas Llosa</resposta><resposta>Gabriel García Márquez</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="2" correta="2"><texto>Quem escreveu a peça Frei Luís de Sousa?</texto><resposta>Gil Vicente</resposta><resposta>Almeida Garrett</resposta><resposta>Camilo Castelo Branco</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="2" correta="1"><texto>Quem criou o detetive Sherlock Holmes?</texto><resposta>Arthur Conan Doyle</resposta><resposta>Agatha Christie</resposta><resposta>Edgar Allan Poe</resposta></pergunta>
+
+	<!--  LITERATURA · NÍVEL 3  -->
+  <pergunta tema="Literatura" nivel="3" correta="2"><texto>Quem escreveu o Livro do Desassossego, assinado por Bernardo Soares?</texto><resposta>Miguel Torga</resposta><resposta>Fernando Pessoa</resposta><resposta>José Régio</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="3" correta="1"><texto>Quem escreveu A Cidade e as Serras?</texto><resposta>Eça de Queirós</resposta><resposta>Aquilino Ribeiro</resposta><resposta>Júlio Dinis</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="3" correta="3"><texto>Quem escreveu Ulisses (1922)?</texto><resposta>Samuel Beckett</resposta><resposta>Virginia Woolf</resposta><resposta>James Joyce</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="3" correta="2"><texto>Quem escreveu Em Busca do Tempo Perdido?</texto><resposta>Gustave Flaubert</resposta><resposta>Marcel Proust</resposta><resposta>Albert Camus</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="3" correta="1"><texto>Quem escreveu A Divina Comédia?</texto><resposta>Dante Alighieri</resposta><resposta>Giovanni Boccaccio</resposta><resposta>Petrarca</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="3" correta="3"><texto>Quem escreveu Grande Sertão: Veredas?</texto><resposta>Machado de Assis</resposta><resposta>Jorge Amado</resposta><resposta>João Guimarães Rosa</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="3" correta="2"><texto>Qual é a poetisa portuguesa autora de Mar Novo?</texto><resposta>Florbela Espanca</resposta><resposta>Sophia de Mello Breyner Andresen</resposta><resposta>Natália Correia</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="3" correta="1"><texto>Quem escreveu Guerra e Paz?</texto><resposta>Liev Tolstói</resposta><resposta>Fiódor Dostoiévski</resposta><resposta>Nikolai Gógol</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="3" correta="3"><texto>Quem escreveu a peça Felizmente Há Luar!?</texto><resposta>Almeida Garrett</resposta><resposta>Bernardo Santareno</resposta><resposta>Luís de Sttau Monteiro</resposta></pergunta>
+  <pergunta tema="Literatura" nivel="3" correta="2"><texto>Quem escreveu Moby Dick?</texto><resposta>Jack London</resposta><resposta>Herman Melville</resposta><resposta>Robert Louis Stevenson</resposta></pergunta>
+
+</perguntas>
